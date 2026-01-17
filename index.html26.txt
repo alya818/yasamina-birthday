@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Happy Birthday Yasamina ✨</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="stars"></div>
+
+  <header class="hero">
+    <h1>Happy Birthday</h1>
+    <h2>Yasamina</h2>
+    <p>A little magic, just for you ✨</p>
+  </header>
+
+  <section class="card">
+    <h3>Dear Yasamina,</h3>
+    <p>
+      Today isn’t just another day.  
+      It’s the day the world got a little brighter.
+      This page is a small spell — made with care, thought,
+      and a lot of admiration — just for you.
+    </p>
+  </section>
+
+  <section class="card">
+    <h3>Your Magic</h3>
+    <ul>
+      <li>✨ Kind heart</li>
+      <li>📚 Beautiful mind</li>
+      <li>💙 Calm strength</li>
+      <li>🌟 Effortless elegance</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>Always yours — in every universe ⚡</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
